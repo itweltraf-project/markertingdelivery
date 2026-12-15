@@ -30,7 +30,21 @@
               const seedD = window.SYMPHOS_SEED.deliveryOrders.find(sd => sd.id === d.id);
               if (seedD && seedD.printMeta) d.printMeta = deepClone(seedD.printMeta);
             }
+            if (d.approvedBy === 'Hendra Wijaya') d.approvedBy = 'Jodi Setiawan';
+            if (Array.isArray(d.trackingLogs)) {
+              d.trackingLogs.forEach(log => {
+                if (log.note === 'Disetujui oleh Hendra Wijaya') log.note = 'Disetujui oleh Jodi Setiawan';
+              });
+            }
           });
+          if (Array.isArray(parsed.users)) {
+            parsed.users.forEach(u => {
+              if (u.id === 'U-01' && u.name === 'Hendra Wijaya') {
+                u.name = 'Jodi Setiawan';
+                if (u.email === 'hendra@symphoselectric.co.id') u.email = 'jodi@symphoselectric.co.id';
+              }
+            });
+          }
           if (Array.isArray(parsed.customers)) {
             const existingIds = new Set(parsed.customers.map(c => c.id));
             parsed.customers.forEach(c => {

@@ -105,7 +105,7 @@ window.SYMPHOS_SEED = {
   },
 
   users: [
-    { id: 'U-01', username: 'superadmin', password: '123456', name: 'Hendra Wijaya', role: 'super_admin', salesId: null, email: 'hendra@symphoselectric.co.id', active: true },
+    { id: 'U-01', username: 'superadmin', password: '123456', name: 'Jodi Setiawan', role: 'super_admin', salesId: null, email: 'jodi@symphoselectric.co.id', active: true },
     { id: 'U-02', username: 'admin', password: '123456', name: 'Rina Kusuma', role: 'admin', salesId: null, email: 'rina.ops@symphoselectric.co.id', active: true },
     { id: 'U-03', username: 'sales1', password: '123456', name: 'Budi Santoso', role: 'sales', salesId: 'SLS-01', email: 'budi.sales@symphoselectric.co.id', active: true },
     { id: 'U-04', username: 'sales2', password: '123456', name: 'Siti Rahma', role: 'sales', salesId: 'SLS-02', email: 'siti.sales@symphoselectric.co.id', active: true },
@@ -303,7 +303,7 @@ window.SYMPHOS_SEED = {
       customerId: 'CUST-02',
       salesId: 'SLS-02',
       approvalStatus: 'Approved',
-      approvedBy: 'Hendra Wijaya',
+      approvedBy: 'Jodi Setiawan',
       approvedAt: '2026-12-06 09:20',
       approvalNotes: 'Prioritas kirim minggu ini.',
       warehouseStatus: 'Siap Kirim',
@@ -318,7 +318,7 @@ window.SYMPHOS_SEED = {
       etaDate: '2026-12-14',
       pod: null,
       trackingLogs: [
-        { time: '2026-12-06 09:20', status: 'DO Disetujui', note: 'Disetujui oleh Hendra Wijaya' },
+        { time: '2026-12-06 09:20', status: 'DO Disetujui', note: 'Disetujui oleh Jodi Setiawan' },
         { time: '2026-12-11 14:10', status: 'Siap Kirim', note: 'Barang selesai disiapkan oleh Tim Gudang' },
         { time: '2026-12-12 09:45', status: 'Dalam Perjalanan', note: 'Resi IND-2026-77412 menuju Jababeka II' }
       ],
